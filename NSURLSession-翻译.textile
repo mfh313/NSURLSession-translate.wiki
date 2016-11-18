@@ -1,5 +1,3 @@
-Welcome to the -translate wiki!
-
 https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSURLSession_class/#//apple_ref/doc/uid/TP40013435-CH1-SW7
 
 NSURLSession这个类和它相关的类提供API接口来下载文档，这些API提供一系列丰富代理方法来支持鉴权或者让你的APP支持在后台下载即使你的app不在运行或者正在挂起。
